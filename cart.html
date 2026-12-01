@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Bag — MAISON VÉRA Boutique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </label>
+        <a href="index.html" class="brand">
+          <span class="brand-name">MAISON VÉRA</span>
+          <span class="brand-sub">Paris · Women&apos;s Atelier</span>
+        </a>
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="shop.html" class="nav-link">Shop All</a>
+          <a href="collections.html" class="nav-link">Collections</a>
+          <a href="orders.html" class="nav-link">Orders</a>
+          <a href="admin.html" class="nav-link">Admin</a>
+        </nav>
+        <div class="header-actions">
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+            <span class="badge-count" data-wishlist-count>0</span>
+          </a>
+          <a href="login.html" class="btn btn-outline btn-sm desktop-only" data-user-link>Sign In</a>
+          <a href="cart.html" class="btn-bag"><span>Bag</span><span class="bag-pill" data-cart-count>0</span></a>
+        </div>
+      </div>
+      <input type="checkbox" id="nav-toggle" />
+      <div class="mobile-drawer">
+        <div class="mobile-drawer-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="shop.html" class="nav-link">Shop All</a>
+          <a href="collections.html" class="nav-link">Collections</a>
+          <a href="wishlist.html" class="nav-link">Wishlist</a>
+          <a href="orders.html" class="nav-link">Order History</a>
+          <a href="login.html" class="nav-link">Sign In / Register</a>
+          <a href="admin.html" class="nav-link">Admin Dashboard</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <p class="eyebrow">Atelier Bag</p>
+          <h1>Your Shopping Bag</h1>
+        </div>
+      </section>
+
+      <section class="container two-col-layout">
+        <div id="cart-items-container">
+          <div class="surface-card" style="text-align: center; padding: 52px 24px">
+            <h2 style="font-size: 28px">Your bag is currently empty</h2>
+            <p class="muted" style="margin-top: 8px">
+              Explore our silk dresses, tailored blazers, and cashmere knits.
+            </p>
+            <div style="margin-top: 22px">
+              <a href="shop.html" class="btn btn-primary btn-sm">Shop Boutique</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="surface-card">
+          <h2 style="font-size: 28px">Order Summary</h2>
+          <p id="shipping-note" class="muted" style="font-size: 13px; margin-top: 8px">
+            Complimentary express shipping on orders over $250.
+          </p>
+          <div style="margin-top: 18px">
+            <div class="summary-row">
+              <span class="muted">Subtotal</span>
+              <strong id="cart-subtotal">$0.00</strong>
+            </div>
+            <div class="summary-row">
+              <span class="muted">Express Shipping</span>
+              <strong id="cart-shipping">$0.00</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Estimated Total</span>
+              <span id="cart-total">$0.00</span>
+            </div>
+          </div>
+          <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 10px">
+            <a href="checkout.html" class="btn btn-primary" style="width: 100%">
+              Proceed to Checkout →
+            </a>
+            <a href="shop.html" class="btn btn-outline btn-sm" style="width: 100%">
+              Continue Shopping
+            </a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom" style="margin-top: 0; border-top: none">
+        © 2026 MAISON VÉRA Boutique · Pure Static HTML5 &amp; CSS3 Edition
+      </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+    <script src="js/boutique.js"></script>
+  </body>
+</html>
